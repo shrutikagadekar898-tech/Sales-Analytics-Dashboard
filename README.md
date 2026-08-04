@@ -55,7 +55,7 @@ The dashboard transforms raw CSV sales data into meaningful visual insights usin
 
 ## Dashboard Preview
 
-![Sales Dashboard](Screenshots/dashboard.png)
+![Sales Dashboard](screenshots/dashboard.png)
 
 ---
 
